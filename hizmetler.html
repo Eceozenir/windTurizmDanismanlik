@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hizmetlerimiz — Wind Turizm Danışmanlık</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+<!-- ═══════════ NAVIGATION ═══════════ -->
+<nav class="nav scrolled" id="mainNav">
+  <a href="index.html" class="nav-logo">
+    <img src="/img/windLogo.png" alt="Wind Turizm Logo" />
+    <div class="nav-logo-text">
+      <span class="brand">WIND</span>
+      <span class="sub">Turizm Danışmanlık</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="hizmetler.html" class="active">Hizmetlerimiz</a>
+    <a href="projeler.html">Projelerimiz</a>
+    <a href="iletisim.html">İletişim</a>
+    <a href="iletisim.html" class="nav-cta">Proje Talep Et</a>
+  </div>
+  <button class="nav-burger" id="burgerBtn" aria-label="Menü">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="closeMenu">✕</button>
+
+  <div class="mobile-menu-logo">
+    <img src="/img/windLogo.png" alt="Wind Turizm Logo" />
+    <div class="mobile-menu-logo-text">
+      <span class="brand">WIND</span>
+      <span class="sub">Turizm Danışmanlık</span>
+    </div>
+  </div>
+
+  <div class="mobile-menu-links">
+    <a href="index.html"      onclick="closeMobile()">Ana Sayfa</a>
+    <a href="hakkimizda.html" onclick="closeMobile()">Hakkımızda</a>
+    <a href="hizmetler.html"  onclick="closeMobile()">Hizmetlerimiz</a>
+    <a href="projeler.html"   onclick="closeMobile()">Projelerimiz</a>
+    <a href="iletisim.html"   onclick="closeMobile()">İletişim</a>
+  </div>
+
+  <div class="mobile-menu-cta">
+    <a href="iletisim.html" onclick="closeMobile()">Proje Talep Et</a>
+  </div>
+</div>
+
+<!-- ═══════════ PAGE HERO ═══════════ -->
+<div class="page-hero">
+  <div class="page-hero-line"></div>
+  <div class="page-hero-content">
+    <div class="section-label">Wind Turizm Danışmanlık</div>
+    <h1><em>Hizmetlerimiz</em></h1>
+    <p style="color:var(--gray-300);font-size:16px;margin-top:16px;max-width:500px;font-weight:300;line-height:1.7;">
+      Fikir aşamasından operasyona kadar her adımda profesyonel destek.
+    </p>
+  </div>
+</div>
+
+<!-- ═══════════ SERVICES LIST ═══════════ -->
+<section class="services-page-section">
+
+  <div id="konsept" class="service-block fade-up">
+    <div>
+      <div class="service-block-num">01</div>
+    </div>
+    <div class="service-block-content">
+      <h2>Konsept & Marka Tasarımı</h2>
+      <p>
+        Bir işletmenin uzun vadeli başarısının temelinde güçlü bir konsept ve tutarlı bir marka kimliği yatar. İşletmenizin hedef kitlesine, konumuna ve vizyonunuza uygun özgün bir konsept geliştiriyor; bunu destekleyen marka kimliği, görsel dil ve iletişim stratejisi oluşturuyoruz.
+      </p>
+      <p>
+        İsim belirleme, logo ve görsel kimlik, menü tasarımı, atmosfer rehberi ve marka sesi gibi tüm unsurları kapsayan bütüncül bir yaklaşım sunuyoruz.
+      </p>
+      <div class="service-tags">
+        <span class="service-tag">Konsept Geliştirme</span>
+        <span class="service-tag">Marka Kimliği</span>
+        <span class="service-tag">Görsel Dil</span>
+        <span class="service-tag">Menü Tasarımı</span>
+        <span class="service-tag">Atmosfer Rehberi</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="fizibilite" class="service-block fade-up">
+    <div>
+      <div class="service-block-num">02</div>
+    </div>
+    <div class="service-block-content">
+      <h2>Fizibilite & Lokasyon Analizi</h2>
+      <p>
+        Yanlış konum seçimi, birçok başarılı konseptin önündeki en büyük engeldir. Kapsamlı demografik analizler, rekabet değerlendirmesi ve trafik çalışmaları ile doğru lokasyonu belirliyoruz.
+      </p>
+      <p>
+        Yatırım maliyeti, tahmini gelir ve geri dönüş süresi hesaplamaları içeren detaylı fizibilite raporları hazırlayarak bilinçli karar almanızı sağlıyoruz.
+      </p>
+      <div class="service-tags">
+        <span class="service-tag">Demografik Analiz</span>
+        <span class="service-tag">Rekabet Değerlendirmesi</span>
+        <span class="service-tag">Fizibilite Raporu</span>
+        <span class="service-tag">Yatırım Planlaması</span>
+        <span class="service-tag">Risk Analizi</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="kurulum" class="service-block fade-up">
+    <div>
+      <div class="service-block-num">03</div>
+    </div>
+    <div class="service-block-content">
+      <h2>Kurulum & Proje Yönetimi</h2>
+      <p>
+        İnşaat sürecinden ekipman tedarikine, mutfak tasarımından salon düzenlemesine kadar tüm kurulum aşamalarını profesyonel proje yönetimi anlayışıyla koordine ediyoruz.
+      </p>
+      <p>
+        Müteahhit seçimi, maliyet kontrolü, zaman çizelgesi yönetimi ve kalite denetimi konularında deneyimli ekibimizle yanınızda oluyoruz. Bütçe aşımları ve zaman kayıplarını minimize ediyoruz.
+      </p>
+      <div class="service-tags">
+        <span class="service-tag">İnşaat Koordinasyonu</span>
+        <span class="service-tag">Ekipman Tedariki</span>
+        <span class="service-tag">Maliyet Kontrolü</span>
+        <span class="service-tag">Kalite Denetimi</span>
+        <span class="service-tag">Açılış Yönetimi</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="personel" class="service-block fade-up">
+    <div>
+      <div class="service-block-num">04</div>
+    </div>
+    <div class="service-block-content">
+      <h2>Personel Yapılanması</h2>
+      <p>
+        Başarılı bir işletmenin arkasında doğru pozisyonlara yerleştirilmiş, iyi eğitilmiş ve motive edilmiş bir ekip vardır. İşletmenizin ihtiyaçlarına uygun organizasyon şeması oluşturuyor, işe alım süreçlerini yönetiyor ve kapsamlı eğitim programları düzenliyoruz.
+      </p>
+      <p>
+        Servis standartları, mutfak prosedürleri, müşteri ilişkileri ve kriz yönetimi konularında ekibinizi hazır hale getiriyoruz.
+      </p>
+      <div class="service-tags">
+        <span class="service-tag">Organizasyon Şeması</span>
+        <span class="service-tag">İşe Alım</span>
+        <span class="service-tag">Eğitim Programları</span>
+        <span class="service-tag">Servis Standartları</span>
+        <span class="service-tag">Performans Takibi</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="operasyon" class="service-block fade-up">
+    <div>
+      <div class="service-block-num">05</div>
+    </div>
+    <div class="service-block-content">
+      <h2>Operasyon Sistemi Kurma</h2>
+      <p>
+        Sürdürülebilir bir işletme için sağlam operasyonel sistemlere ihtiyaç vardır. Standart operasyon prosedürleri (SOP), stok yönetimi, maliyet kontrolü, vardiya planlaması ve raporlama sistemleri kuruyoruz.
+      </p>
+      <p>
+        İşletmenizin kendi kendine yürüyebileceği, ölçeklenebilir ve verimli bir operasyon altyapısı oluşturuyoruz.
+      </p>
+      <div class="service-tags">
+        <span class="service-tag">SOP Hazırlama</span>
+        <span class="service-tag">Stok Yönetimi</span>
+        <span class="service-tag">Maliyet Kontrolü</span>
+        <span class="service-tag">Raporlama Sistemleri</span>
+        <span class="service-tag">Dijital Araç Entegrasyonu</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="iyilestirme" class="service-block fade-up">
+    <div>
+      <div class="service-block-num">06</div>
+    </div>
+    <div class="service-block-content">
+      <h2>Mevcut İşletme İyileştirme</h2>
+      <p>
+        Halihazırda faaliyet gösteren bir işletmeniz varsa ve beklenen performansı yakalayamıyorsanız, kapsamlı bir denetim ve iyileştirme süreciyle yanınızdayız. Zayıf noktaları tespit ediyor, öncelikli eylem planları oluşturuyor ve uygulamada destek sağlıyoruz.
+      </p>
+      <p>
+        Menü optimizasyonu, maliyet azaltımı, müşteri deneyimi iyileştirme ve gelir artırma stratejileri konularında somut sonuçlar üretiyoruz.
+      </p>
+      <div class="service-tags">
+        <span class="service-tag">İşletme Denetimi</span>
+        <span class="service-tag">Menü Optimizasyonu</span>
+        <span class="service-tag">Maliyet Azaltımı</span>
+        <span class="service-tag">Müşteri Deneyimi</span>
+        <span class="service-tag">Gelir Artırma</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ═══════════ PROCESS (compact) ═══════════ -->
+<section class="process-section">
+  <div style="text-align:center;">
+    <div class="section-label fade-up" style="justify-content:center;">Nasıl Çalışıyoruz</div>
+    <h2 class="section-title fade-up fade-up-delay-1" style="text-align:center;">
+      Her projede izlediğimiz <em>5 adımlı süreç</em>
+    </h2>
+  </div>
+
+  <div class="process-steps">
+    <div class="process-step fade-up">
+      <div class="step-num">01</div>
+      <h4>Analiz</h4>
+      <p>Projenizi, hedeflerinizi ve pazar koşullarını kapsamlı şekilde analiz ediyoruz.</p>
+    </div>
+    <div class="process-step fade-up fade-up-delay-1">
+      <div class="step-num">02</div>
+      <h4>Planlama</h4>
+      <p>Stratejik yol haritası, zaman çizelgesi ve bütçe planı oluşturuyoruz.</p>
+    </div>
+    <div class="process-step fade-up fade-up-delay-2">
+      <div class="step-num">03</div>
+      <h4>Kurulum</h4>
+      <p>Tüm kurulum ve yapılanma süreçlerini ekibimizle yönetiyoruz.</p>
+    </div>
+    <div class="process-step fade-up fade-up-delay-3">
+      <div class="step-num">04</div>
+      <h4>Operasyon</h4>
+      <p>Sistemleri devreye alıyor, ekipleri eğitiyor ve süreci yakından izliyoruz.</p>
+    </div>
+    <div class="process-step fade-up fade-up-delay-4">
+      <div class="step-num">05</div>
+      <h4>Gelişim</h4>
+      <p>Sürekli iyileştirme ve büyüme için uzun vadeli danışmanlık desteği veriyoruz.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CTA ═══════════ -->
+<section class="cta-section">
+  <div style="position:relative;z-index:1;">
+    <div class="section-label fade-up" style="justify-content:center;">Hemen Başlayın</div>
+    <h2 class="section-title fade-up fade-up-delay-1" style="text-align:center;">
+      Doğru Kurulan İşletme<br><em>Yıllarca Kazandırır</em>
+    </h2>
+    <p class="section-subtitle fade-up fade-up-delay-2" style="text-align:center;margin:20px auto 48px;">
+      Projenizi değerlendirmek için ücretsiz danışmanlık görüşmesi talep edin.
+    </p>
+    <div class="fade-up fade-up-delay-3" style="display:flex;justify-content:center;">
+      <a href="iletisim.html" class="btn-primary" style="font-size:12px;padding:18px 44px;">
+        <span>Proje Değerlendirme Talep Et</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="/img/windLogo.png" alt="Wind Turizm" />
+      <p>Cafe ve restoran işletmelerinin kuruluş sürecinden operasyonel yapılanmasına kadar tüm aşamalarda profesyonel danışmanlık hizmeti sunuyoruz.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Sayfalar</h4>
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="hizmetler.html">Hizmetlerimiz</a></li>
+        <li><a href="projeler.html">Projelerimiz</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Hizmetler</h4>
+      <ul>
+        <li><a href="hizmetler.html">Konsept Tasarımı</a></li>
+        <li><a href="hizmetler.html">Fizibilite Analizi</a></li>
+        <li><a href="hizmetler.html">Proje Yönetimi</a></li>
+        <li><a href="hizmetler.html">Personel Yapılanması</a></li>
+        <li><a href="hizmetler.html">Operasyon Kurma</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>İletişim</h4>
+      <div class="footer-contact-item">
+        <span class="icon">🌐</span>
+        <span>www.windturizmdanismanlik.com</span>
+      </div>
+      <div class="footer-contact-item">
+        <span class="icon">📧</span>
+        <span>info@windturizmdanismanlik.com</span>
+      </div>
+      <div class="footer-contact-item">
+        <span class="icon">📍</span>
+        <span>İstanbul, Türkiye</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>Copyright © 2025 - WEBADASI Bilgi Teknolojileri - Tüm hakları saklıdır.</p>
+    <div class="footer-socials">
+      <a href="#" title="Instagram">📷</a>
+      <a href="#" title="LinkedIn">💼</a>
+      <a href="#" title="WhatsApp">💬</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => nav.classList.add('scrolled'));
+  const burger = document.getElementById('burgerBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const closeBtn = document.getElementById('closeMenu');
+  burger.addEventListener('click', () => mobileMenu.classList.add('open'));
+  closeBtn.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  function closeMobile() { mobileMenu.classList.remove('open'); }
+  const fadeEls = document.querySelectorAll('.fade-up');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  fadeEls.forEach(el => observer.observe(el));
+
+  // Smooth scroll with nav offset for anchor links
+  document.querySelectorAll('a[href*="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+      const url = new URL(link.href);
+      if (url.pathname.includes('hizmetler') && url.hash) {
+        const target = document.querySelector(url.hash);
+        if (target) {
+          e.preventDefault();
+          const offset = 100;
+          const top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      }
+    });
+  });
+
+  // Dropdown — class-based, no CSS hover conflict
+  (function() {
+    const wrap = document.querySelector('.nav-item-dropdown');
+    const panel = document.querySelector('.nav-dropdown');
+    if (!wrap || !panel) return;
+
+    let timer = null;
+
+    function open() {
+      if (timer) { clearTimeout(timer); timer = null; }
+      wrap.classList.add('is-open');
+      panel.classList.add('is-open');
+    }
+
+    function close() {
+      wrap.classList.remove('is-open');
+      panel.classList.remove('is-open');
+    }
+
+    function scheduleClose() {
+      timer = setTimeout(close, 150);
+    }
+
+    function cancelClose() {
+      if (timer) { clearTimeout(timer); timer = null; }
+    }
+
+    wrap.addEventListener('mouseenter', open);
+    wrap.addEventListener('mouseleave', scheduleClose);
+    panel.addEventListener('mouseenter', cancelClose);
+    panel.addEventListener('mouseleave', scheduleClose);
+
+    document.addEventListener('click', function(e) {
+      if (!wrap.contains(e.target) && !panel.contains(e.target)) close();
+    });
+  })();
+</script>
+</body>
+</html>

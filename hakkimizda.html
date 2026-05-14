@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hakkımızda — Wind Turizm Danışmanlık</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+<!-- ═══════════ NAVIGATION ═══════════ -->
+<nav class="nav scrolled" id="mainNav">
+  <a href="index.html" class="nav-logo">
+    <img src="/img/windLogo.png" alt="Wind Turizm Logo" />
+    <div class="nav-logo-text">
+      <span class="brand">WIND</span>
+      <span class="sub">Turizm Danışmanlık</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html" class="active">Hakkımızda</a>
+    <div class="nav-item-dropdown">
+      <a href="hizmetler.html">Hizmetlerimiz <span class="chevron">▼</span></a>
+      <div class="nav-dropdown">
+        <div class="nav-dropdown-header"><span>Hizmetlerimiz</span></div>
+        <div class="nav-dropdown-grid">
+          <a href="hizmetler.html#konsept" class="nav-dropdown-item">
+            <div class="ddi-icon">🎨</div>
+            <div class="ddi-text">
+              <div class="ddi-title">Konsept &amp; Marka Tasarımı</div>
+              <div class="ddi-desc">Özgün konsept ve marka kimliği</div>
+            </div>
+          </a>
+          <a href="hizmetler.html#fizibilite" class="nav-dropdown-item">
+            <div class="ddi-icon">📊</div>
+            <div class="ddi-text">
+              <div class="ddi-title">Fizibilite &amp; Lokasyon</div>
+              <div class="ddi-desc">Doğru konum ve yatırım analizi</div>
+            </div>
+          </a>
+          <a href="hizmetler.html#kurulum" class="nav-dropdown-item">
+            <div class="ddi-icon">🏗️</div>
+            <div class="ddi-text">
+              <div class="ddi-title">Kurulum &amp; Proje Yönetimi</div>
+              <div class="ddi-desc">Açılışa kadar tam süreç yönetimi</div>
+            </div>
+          </a>
+          <a href="hizmetler.html#personel" class="nav-dropdown-item">
+            <div class="ddi-icon">👥</div>
+            <div class="ddi-text">
+              <div class="ddi-title">Personel Yapılanması</div>
+              <div class="ddi-desc">Ekip kurma ve eğitim programları</div>
+            </div>
+          </a>
+          <a href="hizmetler.html#operasyon" class="nav-dropdown-item">
+            <div class="ddi-icon">⚙️</div>
+            <div class="ddi-text">
+              <div class="ddi-title">Operasyon Sistemi</div>
+              <div class="ddi-desc">Verimli ve ölçeklenebilir sistemler</div>
+            </div>
+          </a>
+          <a href="hizmetler.html#iyilestirme" class="nav-dropdown-item">
+            <div class="ddi-icon">📈</div>
+            <div class="ddi-text">
+              <div class="ddi-title">Mevcut İşletme İyileştirme</div>
+              <div class="ddi-desc">Karlılık ve verimlilik artırma</div>
+            </div>
+          </a>
+        </div>
+        <div class="nav-dropdown-footer">
+          <a href="hizmetler.html">Tüm Hizmetleri İncele →</a>
+          <span class="ddf-note">6 farklı hizmet alanı</span>
+        </div>
+      </div>
+    </div>
+    <a href="projeler.html">Projelerimiz</a>
+    <a href="iletisim.html">İletişim</a>
+    <a href="iletisim.html" class="nav-cta">Proje Talep Et</a>
+  </div>
+  <button class="nav-burger" id="burgerBtn" aria-label="Menü">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="closeMenu">✕</button>
+
+  <div class="mobile-menu-logo">
+    <img src="/img/windLogo.png" alt="Wind Turizm Logo" />
+    <div class="mobile-menu-logo-text">
+      <span class="brand">WIND</span>
+      <span class="sub">Turizm Danışmanlık</span>
+    </div>
+  </div>
+
+  <div class="mobile-menu-links">
+    <a href="index.html"      onclick="closeMobile()">Ana Sayfa</a>
+    <a href="hakkimizda.html" onclick="closeMobile()">Hakkımızda</a>
+    <a href="hizmetler.html"  onclick="closeMobile()">Hizmetlerimiz</a>
+    <a href="projeler.html"   onclick="closeMobile()">Projelerimiz</a>
+    <a href="iletisim.html"   onclick="closeMobile()">İletişim</a>
+  </div>
+
+  <div class="mobile-menu-cta">
+    <a href="iletisim.html" onclick="closeMobile()">Proje Talep Et</a>
+  </div>
+</div>
+
+<!-- ═══════════ PAGE HERO ═══════════ -->
+<div class="page-hero">
+  <div class="page-hero-line"></div>
+  <div class="page-hero-content fade-up">
+    <div class="section-label">Wind Turizm Danışmanlık</div>
+    <h1>Biz <em>Kimiz</em>?</h1>
+  </div>
+</div>
+
+<!-- ═══════════ ABOUT INTRO ═══════════ -->
+<section class="about-intro">
+  <div class="about-intro-text">
+    <div class="section-label fade-up">Hakkımızda</div>
+    <h2 class="section-title fade-up fade-up-delay-1">
+      Strateji, operasyon ve<br><em>sürdürme sistemi</em>
+    </h2>
+    <div class="gold-divider fade-up fade-up-delay-2"><div class="diamond"></div></div>
+    <p class="fade-up fade-up-delay-2">
+      Wind Turizm & Danışmanlık, cafe ve restoran işletmelerinin kuruluş sürecinden operasyonel yapılanmasına kadar tüm aşamalarda profesyonel danışmanlık hizmeti sunmak amacıyla kurulmuştur.
+    </p>
+    <p class="fade-up fade-up-delay-3">
+      Doğru lokasyon seçimi, konsept oluşturma, inşaat ve kurulum süreçleri, personel yapılanması ve operasyonel sistem kurulumu gibi kritik adımlarda işletmelere rehberlik ediyoruz.
+    </p>
+    <p class="fade-up fade-up-delay-3">
+      Amacımız; yatırımcıların zaman ve maliyet kaybı yaşamadan, doğru planlama ile sürdürülebilir ve kârlı işletmeler kurmasını sağlamaktır.
+    </p>
+    <p class="fade-up fade-up-delay-4">
+      Her projeye özel yaklaşımımız ile, fikir aşamasından işletmenin aktif şekilde çalıştığı sürece kadar tüm süreci profesyonel bir bakış açısıyla yönetiyoruz.
+    </p>
+    <div class="fade-up fade-up-delay-4" style="margin-top:36px;">
+      <a href="iletisim.html" class="btn-primary">
+        <span>Bizimle İletişime Geçin</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="about-intro-visual fade-up fade-up-delay-2">
+    <div class="about-logo-wrap">
+      <img src="logo-gri.jpeg" alt="Wind Turizm Gri Logo" />
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ VISION MISSION ═══════════ -->
+<section class="vmm-section">
+  <div style="text-align:center;">
+    <div class="section-label fade-up" style="justify-content:center;">Kimliğimiz</div>
+    <h2 class="section-title fade-up fade-up-delay-1" style="text-align:center;">
+      Vizyonumuz, Misyonumuz &amp; <em>Markamız</em>
+    </h2>
+  </div>
+
+  <div class="vmm-grid">
+    <div class="vmm-card fade-up">
+      <div class="vmm-icon">🔭</div>
+      <h3>Vizyonumuz</h3>
+      <p>Yeme-içme sektöründe; doğru planlama, güçlü operasyon ve sürdürülebilir başarı sağlayan projeler ile sektörde güvenilir ve tercih edilen bir danışmanlık markası olmak.</p>
+      <br>
+      <p>Kurulan her işletmenin uzun vadeli başarıya ulaşmasını sağlayan bir çözüm ortağı haline gelmek.</p>
+    </div>
+    <div class="vmm-card fade-up fade-up-delay-1">
+      <div class="vmm-icon">🎯</div>
+      <h3>Misyonumuz</h3>
+      <p>Cafe ve restoran yatırımı yapmak isteyen girişimcilere; doğru kararlar alabilecekleri, risksiz ve planlı bir süreç sunmak.</p>
+      <br>
+      <p>Kurulumdan işletme yönetimine kadar tüm aşamalarda profesyonel destek vererek, işletmelerin verimli, düzenli ve kârlı şekilde faaliyet göstermesine katkı sağlamak.</p>
+    </div>
+    <div class="vmm-card fade-up fade-up-delay-2">
+      <div class="vmm-icon">💡</div>
+      <h3>Marka Felsefesi</h3>
+      <p>Wind, işletme kurulumunu sadece fiziksel bir süreç olarak değil; strateji, operasyon ve sürdürme sistemi olarak ele alan bir danışmanlık markasıdır.</p>
+      <br>
+      <p>İşletmelerin fikirden sürdürülebilir başarıya giden yolunu kuruyoruz.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ VALUES ═══════════ -->
+<section class="values-section">
+  <div style="text-align:center;">
+    <div class="section-label fade-up" style="justify-content:center;">Değerlerimiz</div>
+    <h2 class="section-title fade-up fade-up-delay-1" style="text-align:center;">
+      Bizi <em>farklı kılan</em> ilkeler
+    </h2>
+  </div>
+
+  <div class="values-grid" style="margin-top:50px;">
+    <div class="value-card fade-up">
+      <div class="icon">🤝</div>
+      <h4>Güven</h4>
+      <p>Her projede şeffaflık ve dürüstlüğü ön planda tutarak kalıcı ilişkiler kuruyoruz.</p>
+    </div>
+    <div class="value-card fade-up fade-up-delay-1">
+      <div class="icon">⭐</div>
+      <h4>Mükemmellik</h4>
+      <p>Her detayda en yüksek standartları hedefliyor, kaliteden taviz vermiyoruz.</p>
+    </div>
+    <div class="value-card fade-up fade-up-delay-2">
+      <div class="icon">🌱</div>
+      <h4>Sürdürülebilirlik</h4>
+      <p>Uzun vadeli başarıyı ön planda tutarak, kalıcı ve sürdürülebilir çözümler üretiyoruz.</p>
+    </div>
+    <div class="value-card fade-up fade-up-delay-3">
+      <div class="icon">💎</div>
+      <h4>Özgünlük</h4>
+      <p>Her projeye özel yaklaşım geliştiriyor, şablonların ötesine geçiyoruz.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CTA ═══════════ -->
+<section class="cta-section">
+  <div style="position:relative;z-index:1;">
+    <div class="section-label fade-up" style="justify-content:center;">Hemen Başlayın</div>
+    <h2 class="section-title fade-up fade-up-delay-1" style="text-align:center;">
+      Projenizi birlikte<br><em>hayata geçirelim</em>
+    </h2>
+    <p class="section-subtitle fade-up fade-up-delay-2" style="text-align:center; margin:20px auto 48px;">
+      Danışmanlık hizmetlerimiz hakkında bilgi almak ve ücretsiz proje değerlendirmesi için iletişime geçin.
+    </p>
+    <div class="fade-up fade-up-delay-3" style="display:flex;justify-content:center;">
+      <a href="iletisim.html" class="btn-primary" style="font-size:12px;padding:18px 44px;">
+        <span>İletişime Geçin</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="/img/windLogo.png" alt="Wind Turizm" />
+      <p>Cafe ve restoran işletmelerinin kuruluş sürecinden operasyonel yapılanmasına kadar tüm aşamalarda profesyonel danışmanlık hizmeti sunuyoruz.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Sayfalar</h4>
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="hizmetler.html">Hizmetlerimiz</a></li>
+        <li><a href="projeler.html">Projelerimiz</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Hizmetler</h4>
+      <ul>
+        <li><a href="hizmetler.html">Konsept Tasarımı</a></li>
+        <li><a href="hizmetler.html">Fizibilite Analizi</a></li>
+        <li><a href="hizmetler.html">Proje Yönetimi</a></li>
+        <li><a href="hizmetler.html">Personel Yapılanması</a></li>
+        <li><a href="hizmetler.html">Operasyon Kurma</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>İletişim</h4>
+      <div class="footer-contact-item">
+        <span class="icon">🌐</span>
+        <span>www.windturizmdanismanlik.com</span>
+      </div>
+      <div class="footer-contact-item">
+        <span class="icon">📧</span>
+        <span>info@windturizmdanismanlik.com</span>
+      </div>
+      <div class="footer-contact-item">
+        <span class="icon">📍</span>
+        <span>İstanbul, Türkiye</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>Copyright © 2025 - WEBADASI Bilgi Teknolojileri - Tüm hakları saklıdır.</p>
+    <div class="footer-socials">
+      <a href="#" title="Instagram">📷</a>
+      <a href="#" title="LinkedIn">💼</a>
+      <a href="#" title="WhatsApp">💬</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+    if (window.scrollY <= 40) nav.classList.add('scrolled');
+  });
+  const burger = document.getElementById('burgerBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const closeBtn = document.getElementById('closeMenu');
+  burger.addEventListener('click', () => mobileMenu.classList.add('open'));
+  closeBtn.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  function closeMobile() { mobileMenu.classList.remove('open'); }
+  const fadeEls = document.querySelectorAll('.fade-up');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  fadeEls.forEach(el => observer.observe(el));
+
+  // Dropdown — class-based, no CSS hover conflict
+  (function() {
+    const wrap = document.querySelector('.nav-item-dropdown');
+    const panel = document.querySelector('.nav-dropdown');
+    if (!wrap || !panel) return;
+
+    let timer = null;
+
+    function open() {
+      if (timer) { clearTimeout(timer); timer = null; }
+      wrap.classList.add('is-open');
+      panel.classList.add('is-open');
+    }
+
+    function close() {
+      wrap.classList.remove('is-open');
+      panel.classList.remove('is-open');
+    }
+
+    function scheduleClose() {
+      timer = setTimeout(close, 150);
+    }
+
+    function cancelClose() {
+      if (timer) { clearTimeout(timer); timer = null; }
+    }
+
+    wrap.addEventListener('mouseenter', open);
+    wrap.addEventListener('mouseleave', scheduleClose);
+    panel.addEventListener('mouseenter', cancelClose);
+    panel.addEventListener('mouseleave', scheduleClose);
+
+    // Close on outside click
+    document.addEventListener('click', function(e) {
+      if (!wrap.contains(e.target) && !panel.contains(e.target)) close();
+    });
+  })();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projelerimiz — Wind Turizm Danışmanlık</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+<!-- ═══════════ NAVIGATION ═══════════ -->
+<nav class="nav scrolled" id="mainNav">
+  <a href="index.html" class="nav-logo">
+    <img src="/img/windLogo.png" alt="Wind Turizm Logo" />
+    <div class="nav-logo-text">
+      <span class="brand">WIND</span>
+      <span class="sub">Turizm Danışmanlık</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <div class="nav-item-dropdown">
+      <a href="hizmetler.html">Hizmetlerimiz <span class="chevron">▼</span></a>
+      <div class="nav-dropdown">
+        <div class="nav-dropdown-header"><span>Hizmetlerimiz</span></div>
+        <div class="nav-dropdown-grid">
+          <a href="hizmetler.html#konsept" class="nav-dropdown-item">
+            <div class="ddi-icon">🎨</div>
+            <div class="ddi-text">
+              <div class="ddi-title">Konsept &amp; Marka Tasarımı</div>
+              <div class="ddi-desc">Özgün konsept ve marka kimliği</div>
+            </div>
+          </a>
+          <a href="hizmetler.html#fizibilite" class="nav-dropdown-item">
+            <div class="ddi-icon">📊</div>
+            <div class="ddi-text">
+              <div class="ddi-title">Fizibilite &amp; Lokasyon</div>
+              <div class="ddi-desc">Doğru konum ve yatırım analizi</div>
+            </div>
+          </a>
+          <a href="hizmetler.html#kurulum" class="nav-dropdown-item">
+            <div class="ddi-icon">🏗️</div>
+            <div class="ddi-text">
+              <div class="ddi-title">Kurulum &amp; Proje Yönetimi</div>
+              <div class="ddi-desc">Açılışa kadar tam süreç yönetimi</div>
+            </div>
+          </a>
+          <a href="hizmetler.html#personel" class="nav-dropdown-item">
+            <div class="ddi-icon">👥</div>
+            <div class="ddi-text">
+              <div class="ddi-title">Personel Yapılanması</div>
+              <div class="ddi-desc">Ekip kurma ve eğitim programları</div>
+            </div>
+          </a>
+          <a href="hizmetler.html#operasyon" class="nav-dropdown-item">
+            <div class="ddi-icon">⚙️</div>
+            <div class="ddi-text">
+              <div class="ddi-title">Operasyon Sistemi</div>
+              <div class="ddi-desc">Verimli ve ölçeklenebilir sistemler</div>
+            </div>
+          </a>
+          <a href="hizmetler.html#iyilestirme" class="nav-dropdown-item">
+            <div class="ddi-icon">📈</div>
+            <div class="ddi-text">
+              <div class="ddi-title">Mevcut İşletme İyileştirme</div>
+              <div class="ddi-desc">Karlılık ve verimlilik artırma</div>
+            </div>
+          </a>
+        </div>
+        <div class="nav-dropdown-footer">
+          <a href="hizmetler.html">Tüm Hizmetleri İncele →</a>
+          <span class="ddf-note">6 farklı hizmet alanı</span>
+        </div>
+      </div>
+    </div>
+    <a href="projeler.html" class="active">Projelerimiz</a>
+    <a href="iletisim.html">İletişim</a>
+    <a href="iletisim.html" class="nav-cta">Proje Talep Et</a>
+  </div>
+  <button class="nav-burger" id="burgerBtn" aria-label="Menü">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="closeMenu">✕</button>
+
+  <div class="mobile-menu-logo">
+    <img src="/img/windLogo.png" alt="Wind Turizm Logo" />
+    <div class="mobile-menu-logo-text">
+      <span class="brand">WIND</span>
+      <span class="sub">Turizm Danışmanlık</span>
+    </div>
+  </div>
+
+  <div class="mobile-menu-links">
+    <a href="index.html"      onclick="closeMobile()">Ana Sayfa</a>
+    <a href="hakkimizda.html" onclick="closeMobile()">Hakkımızda</a>
+    <a href="hizmetler.html"  onclick="closeMobile()">Hizmetlerimiz</a>
+    <a href="projeler.html"   onclick="closeMobile()">Projelerimiz</a>
+    <a href="iletisim.html"   onclick="closeMobile()">İletişim</a>
+  </div>
+
+  <div class="mobile-menu-cta">
+    <a href="iletisim.html" onclick="closeMobile()">Proje Talep Et</a>
+  </div>
+</div>
+
+<!-- ═══════════ PAGE HERO ═══════════ -->
+<div class="page-hero">
+  <div class="page-hero-line"></div>
+  <div class="page-hero-content">
+    <div class="section-label">Wind Turizm Danışmanlık</div>
+    <h1>Başarıyla Tamamlanan<br><em>Projelerimiz</em></h1>
+    <p style="color:var(--gray-300);font-size:16px;margin-top:16px;max-width:500px;font-weight:300;line-height:1.7;">
+      Fikir aşamasından başarılı işletmeye dönüştürdüğümüz projeler.
+    </p>
+  </div>
+</div>
+
+<!-- ═══════════ PROJECTS ═══════════ -->
+<section class="projects-section">
+
+  <div class="projects-filter fade-up">
+    <button class="filter-btn active" data-filter="all">Tümü</button>
+    <button class="filter-btn" data-filter="cafe">Cafe</button>
+    <button class="filter-btn" data-filter="restoran">Restoran</button>
+    <button class="filter-btn" data-filter="iyilestirme">İyileştirme</button>
+  </div>
+
+  <div class="projects-grid" id="projectsGrid">
+
+    <div class="project-card fade-up" data-category="cafe">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#1a3a4a,#2a6080);">
+        ☕
+      </div>
+      <div class="project-body">
+        <div class="project-type">Cafe — Yeni Kurulum</div>
+        <h3>Sera Coffee House</h3>
+        <p>Boğaz manzaralı butik cafe projesinin konsept geliştirmeden açılışa kadar tüm süreci yönetildi.</p>
+        <div class="project-meta">
+          <span>📍 İstanbul, Beşiktaş</span>
+          <span>· 2024</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-up fade-up-delay-1" data-category="restoran">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#2d1f0e,#5c3d1e);">
+        🍽️
+      </div>
+      <div class="project-body">
+        <div class="project-type">Restoran — Yeni Kurulum</div>
+        <h3>Anatolia Kitchen</h3>
+        <p>Geleneksel Anadolu mutfağını modern yorumla sunan restoranın fizibilite, kurulum ve personel yapılanması.</p>
+        <div class="project-meta">
+          <span>📍 İstanbul, Kadıköy</span>
+          <span>· 2024</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-up fade-up-delay-2" data-category="iyilestirme">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#1f2d1a,#3d5c1f);">
+        📈
+      </div>
+      <div class="project-body">
+        <div class="project-type">Mevcut İşletme — İyileştirme</div>
+        <h3>Bosphorus Lounge</h3>
+        <p>Zarar eden işletmenin kapsamlı denetimi, menü optimizasyonu ve operasyon yeniden yapılandırması ile kâra geçirildi.</p>
+        <div class="project-meta">
+          <span>📍 İstanbul, Ortaköy</span>
+          <span>· 2023</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-up" data-category="cafe">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#1a2a4a,#304060);">
+        🫖
+      </div>
+      <div class="project-body">
+        <div class="project-type">Cafe — Yeni Kurulum</div>
+        <h3>The Corner Bakery & Cafe</h3>
+        <p>Butik fırın-cafe konseptinin sıfırdan kurulumu; marka tasarımı, ekipman tedariki ve ekip eğitimi dahil.</p>
+        <div class="project-meta">
+          <span>📍 İstanbul, Nişantaşı</span>
+          <span>· 2023</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-up fade-up-delay-1" data-category="restoran">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#2a1a2a,#5a3060);">
+        🥩
+      </div>
+      <div class="project-body">
+        <div class="project-type">Restoran — Yeni Kurulum</div>
+        <h3>Ember Steakhouse</h3>
+        <p>Premium et restoranı konseptinin lokasyon analizinden açılışa kadar 360 derece proje yönetimi.</p>
+        <div class="project-meta">
+          <span>📍 İstanbul, Levent</span>
+          <span>· 2023</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-up fade-up-delay-2" data-category="iyilestirme">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#1a1a2a,#2a2a5a);">
+        🔄
+      </div>
+      <div class="project-body">
+        <div class="project-type">Mevcut İşletme — İyileştirme</div>
+        <h3>Mavi Cafe Zinciri</h3>
+        <p>3 şubeli cafe zincirinin operasyon standardizasyonu, maliyet optimizasyonu ve satış artırma projesi.</p>
+        <div class="project-meta">
+          <span>📍 İstanbul, Çeşitli Şubeler</span>
+          <span>· 2022</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-up" data-category="cafe">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#2a2010,#5a4a20);">
+        🌿
+      </div>
+      <div class="project-body">
+        <div class="project-type">Cafe — Yeni Kurulum</div>
+        <h3>Green Cup Specialty Coffee</h3>
+        <p>Specialty coffee odaklı konsept cafe; ürün eğitimi, servis standartları ve sosyal medya stratejisi dahil.</p>
+        <div class="project-meta">
+          <span>📍 İstanbul, Cihangir</span>
+          <span>· 2022</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-up fade-up-delay-1" data-category="restoran">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#1a3020,#2a5030);">
+        🌊
+      </div>
+      <div class="project-body">
+        <div class="project-type">Restoran — Yeni Kurulum</div>
+        <h3>Sahil Balık Restaurant</h3>
+        <p>Deniz ürünleri restoranı; yer belirleme, mutfak tasarımı, personel eğitimi ve operasyon kurulumu.</p>
+        <div class="project-meta">
+          <span>📍 İstanbul, Arnavutköy</span>
+          <span>· 2022</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-up fade-up-delay-2" data-category="iyilestirme">
+      <div class="project-thumb" style="background:linear-gradient(135deg,#251520,#503040);">
+        💡
+      </div>
+      <div class="project-body">
+        <div class="project-type">Mevcut İşletme — İyileştirme</div>
+        <h3>Gurme Pastaneler</h3>
+        <p>Köklü pastane markasının dijital dönüşümü, ürün portföy optimizasyonu ve personel yeniden yapılandırması.</p>
+        <div class="project-meta">
+          <span>📍 İstanbul, Anadolu Yakası</span>
+          <span>· 2021</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Not: Projeler placeholder verileridir -->
+  <div class="fade-up" style="text-align:center;margin-top:60px;padding:40px;border:1px solid rgba(255,255,255,0.06);border-radius:8px;background:rgba(255,255,255,0.02);">
+    <p style="font-family:var(--font-display);font-size:28px;font-weight:300;color:var(--white);margin-bottom:12px;">
+      Projeniz de burada olabilir
+    </p>
+    <p style="font-size:14px;color:var(--gray-500);margin-bottom:28px;">
+      Hayalinizdeki işletmeyi birlikte gerçeğe dönüştürelim.
+    </p>
+    <a href="iletisim.html" class="btn-primary">
+      <span>Proje Değerlendirme Talep Et</span>
+      <span class="arrow">→</span>
+    </a>
+  </div>
+
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="/img/windLogo.png" alt="Wind Turizm" />
+      <p>Cafe ve restoran işletmelerinin kuruluş sürecinden operasyonel yapılanmasına kadar tüm aşamalarda profesyonel danışmanlık hizmeti sunuyoruz.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Sayfalar</h4>
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="hizmetler.html">Hizmetlerimiz</a></li>
+        <li><a href="projeler.html">Projelerimiz</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Hizmetler</h4>
+      <ul>
+        <li><a href="hizmetler.html">Konsept Tasarımı</a></li>
+        <li><a href="hizmetler.html">Fizibilite Analizi</a></li>
+        <li><a href="hizmetler.html">Proje Yönetimi</a></li>
+        <li><a href="hizmetler.html">Personel Yapılanması</a></li>
+        <li><a href="hizmetler.html">Operasyon Kurma</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>İletişim</h4>
+      <div class="footer-contact-item">
+        <span class="icon">🌐</span>
+        <span>www.windturizmdanismanlik.com</span>
+      </div>
+      <div class="footer-contact-item">
+        <span class="icon">📧</span>
+        <span>info@windturizmdanismanlik.com</span>
+      </div>
+      <div class="footer-contact-item">
+        <span class="icon">📍</span>
+        <span>İstanbul, Türkiye</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>Copyright © 2025 - WEBADASI Bilgi Teknolojileri - Tüm hakları saklıdır.</p>
+    <div class="footer-socials">
+      <a href="#" title="Instagram">📷</a>
+      <a href="#" title="LinkedIn">💼</a>
+      <a href="#" title="WhatsApp">💬</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => nav.classList.add('scrolled'));
+
+  const burger = document.getElementById('burgerBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const closeBtn = document.getElementById('closeMenu');
+  burger.addEventListener('click', () => mobileMenu.classList.add('open'));
+  closeBtn.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  function closeMobile() { mobileMenu.classList.remove('open'); }
+
+  // Filter
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.project-card');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      cards.forEach(card => {
+        const cat = card.dataset.category;
+        card.style.display = (filter === 'all' || cat === filter) ? 'block' : 'none';
+      });
+    });
+  });
+
+  const fadeEls = document.querySelectorAll('.fade-up');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  fadeEls.forEach(el => observer.observe(el));
+
+  // Dropdown — class-based, no CSS hover conflict
+  (function() {
+    const wrap = document.querySelector('.nav-item-dropdown');
+    const panel = document.querySelector('.nav-dropdown');
+    if (!wrap || !panel) return;
+
+    let timer = null;
+
+    function open() {
+      if (timer) { clearTimeout(timer); timer = null; }
+      wrap.classList.add('is-open');
+      panel.classList.add('is-open');
+    }
+
+    function close() {
+      wrap.classList.remove('is-open');
+      panel.classList.remove('is-open');
+    }
+
+    function scheduleClose() {
+      timer = setTimeout(close, 150);
+    }
+
+    function cancelClose() {
+      if (timer) { clearTimeout(timer); timer = null; }
+    }
+
+    wrap.addEventListener('mouseenter', open);
+    wrap.addEventListener('mouseleave', scheduleClose);
+    panel.addEventListener('mouseenter', cancelClose);
+    panel.addEventListener('mouseleave', scheduleClose);
+
+    // Close on outside click
+    document.addEventListener('click', function(e) {
+      if (!wrap.contains(e.target) && !panel.contains(e.target)) close();
+    });
+  })();
+
+</script>
+</body>
+</html>
